@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Gift card PlayStation Store 100 USD: detalle del código">
+  <defs>
+    <radialGradient id="halo5c" cx="22%" cy="12%" r="88%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0a0818" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card5c" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171238"/>
+      <stop offset="100%" stop-color="#0f0c26"/>
+    </linearGradient>
+    <pattern id="malla5c" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0 L0 0 0 34" fill="none" stroke="#2a2358" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#0a0818"/>
+  <rect width="800" height="600" fill="url(#malla5c)" opacity="0.5"/>
+  <rect width="800" height="600" fill="url(#halo5c)"/>
+  <text x="120" y="128" fill="#22d3ee" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="30" font-weight="700">TU CÓDIGO</text>
+  <rect x="120" y="176" width="560" height="150" rx="16" fill="url(#card5c)" stroke="#22d3ee" stroke-width="3"/>
+  <text x="400" y="248" text-anchor="middle" fill="#ece9f8" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="44" font-weight="700" letter-spacing="8">MRC7-4KD9</text>
+  <text x="400" y="292" text-anchor="middle" fill="#a49fce" font-family="Inter, Segoe UI, sans-serif" font-size="20">Saldo PlayStation Store</text>
+  <rect x="120" y="358" width="270" height="110" rx="14" fill="url(#card5c)" stroke="#2a2358" stroke-width="2"/>
+  <text x="150" y="400" fill="#a49fce" font-family="Inter, Segoe UI, sans-serif" font-size="18">Entrega</text>
+  <text x="150" y="432" fill="#ece9f8" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="26" font-weight="700">30 minutos</text>
+  <rect x="410" y="358" width="270" height="110" rx="14" fill="url(#card5c)" stroke="#2a2358" stroke-width="2"/>
+  <text x="440" y="400" fill="#a49fce" font-family="Inter, Segoe UI, sans-serif" font-size="18">Atención</text>
+  <text x="440" y="432" fill="#ece9f8" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="26" font-weight="700">10:00 a 00:00</text>
+  <g transform="translate(690,128) scale(0.36)"><ellipse cx="0" cy="0" rx="52" ry="16" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)" opacity="0.9"/><circle cx="0" cy="0" r="28" fill="#22d3ee"/><circle cx="-9" cy="-8" r="6" fill="#0a0818" opacity="0.35"/><circle cx="8" cy="7" r="4" fill="#0a0818" opacity="0.25"/><path d="M-52 8 A52 16 0 0 0 52 -8" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)"/></g>
+</svg>

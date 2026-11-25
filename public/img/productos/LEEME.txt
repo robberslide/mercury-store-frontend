@@ -1,0 +1,36 @@
+CARPETA DE FOTOS REALES — Mercury Store
+=======================================
+
+El sitio toma estas fotos automáticamente, sin tocar código. Si una foto
+no está, se muestra la ilustración de respaldo de img/ y nada se rompe.
+
+Nombre de archivo: <codigo-del-producto-en-minusculas>-<numero>.jpg
+  -1  imagen principal (la que se ve en el catálogo y en el detalle)
+  -2  segunda vista
+  -3  tercera vista
+
+YA CARGADAS
+-----------
+  rec-001-1.jpg   1.000 monedas Fortnite
+  rec-002-1.jpg   2.800 monedas Fortnite
+  rec-003-1.jpg   10 millones GTA V Online
+  rec-004-1.jpg   110 diamantes Free Fire
+  rec-005-1.jpg   Bits Twitch
+  gft-001-1.jpg   Gift card PlayStation Store 100 USD
+  jpc-001-1.jpg   Juego para PC a elección
+  cta-001-1.jpg   Cuenta premium 30 días
+  mer-001-1.jpg   Camiseta oficial Mercury Store
+
+FALTAN
+------
+  gft-002-1.jpg   Gift card Steam 10 USD
+  mer-002-1.jpg   Pack de fondos de pantalla
+
+Las vistas -2 y -3 de todos los productos todavía usan las ilustraciones
+(pasos de entrega y detalle del código). Si agregas fotos con esos nombres,
+también hay que sumarlas al arreglo "fotos" del producto en js/datos.js.
+
+Recomendaciones:
+  - Proporción 4:3, 1000 x 750 px, sobre fondo oscuro.
+  - Bajo 300 KB por archivo.
+  - Producto nuevo en el panel: código REC-006 -> img/productos/rec-006-1.jpg

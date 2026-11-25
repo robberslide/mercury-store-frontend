@@ -1,0 +1,101 @@
+/* ============================================================
+   estilos.css — Ajustes sobre Bootstrap
+   Bootstrap pone la grilla, los componentes y el modo oscuro
+   (data-bs-theme="dark"). Aquí solo va la identidad de marca:
+   paleta noche/violeta/cian del logo y la tipografía.
+   ============================================================ */
+:root,
+[data-bs-theme='dark'] {
+  --ms-noche: #0a0818;
+  --ms-papel: #12102a;
+  --ms-elevado: #1b1740;
+  --ms-borde: #322b66;
+  --ms-cian: #22d3ee;
+  --ms-violeta: #7c3aed;
+
+  --bs-body-bg: var(--ms-noche);
+  --bs-body-color: #ece9f8;
+  --bs-secondary-color: #a49fce;
+  --bs-border-color: var(--ms-borde);
+  --bs-link-color: var(--ms-cian);
+  --bs-link-color-rgb: 34, 211, 238;
+  --bs-link-hover-color: #67e8f9;
+  --bs-info: var(--ms-cian);
+  --bs-info-rgb: 34, 211, 238;
+  --bs-body-font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --bs-tertiary-bg: var(--ms-elevado);
+}
+
+body {
+  background-image:
+    radial-gradient(900px 420px at 12% -8%, rgba(124, 58, 237, 0.28), transparent 65%),
+    radial-gradient(760px 380px at 92% 4%, rgba(34, 211, 238, 0.16), transparent 60%);
+  background-repeat: no-repeat;
+}
+
+h1, h2, h3, .marca, .display-5, .display-4 {
+  font-family: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- Barra de navegación ---------- */
+.barra-principal {
+  background: rgba(10, 8, 24, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--ms-borde);
+}
+.barra-principal .nav-link.active { color: var(--ms-cian) !important; }
+.marca { color: #fff; }
+
+/* ---------- Superficies ---------- */
+.panel,
+.card {
+  --bs-card-bg: var(--ms-papel);
+  --bs-card-border-color: var(--ms-borde);
+  background-color: var(--ms-papel);
+  border: 1px solid var(--ms-borde);
+  border-radius: 0.75rem;
+}
+.list-group.panel { overflow: hidden; }
+.list-group-item { border-color: var(--ms-borde); }
+
+.table { --bs-table-bg: transparent; --bs-table-hover-bg: rgba(34, 211, 238, 0.06); }
+
+/* ---------- Productos ---------- */
+.tarjeta-producto { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.tarjeta-producto:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 1px var(--ms-cian), 0 0 26px rgba(34, 211, 238, 0.25);
+}
+.tarjeta-producto img { background: var(--ms-elevado); }
+.precio { font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 1.15rem; color: #fff; }
+
+.miniatura {
+  width: 76px; height: 57px; padding: 0; overflow: hidden;
+  border: 2px solid var(--ms-borde); border-radius: 0.5rem; background: var(--ms-elevado);
+}
+.miniatura img { width: 100%; height: 100%; object-fit: cover; }
+.miniatura.activa { border-color: var(--ms-cian); }
+
+.selector-cantidad { width: 120px; }
+.selector-cantidad .input-group-text { min-width: 40px; }
+
+/* ---------- Portada ---------- */
+.paso {
+  display: inline-grid; place-items: center; width: 2.25rem; height: 2.25rem;
+  border-radius: 50%; background: var(--ms-violeta); font-weight: 700;
+}
+
+/* ---------- Botón principal con texto oscuro sobre cian ---------- */
+.btn-info { --bs-btn-color: #0a0818; --bs-btn-hover-color: #0a0818; --bs-btn-active-color: #0a0818; font-weight: 600; }
+
+/* ---------- Panel admin ---------- */
+.menu-admin .nav-link { color: var(--bs-body-color); }
+.menu-admin .nav-link.active { background: var(--ms-violeta); }
+@media (max-width: 767.98px) {
+  .menu-admin { overflow-x: auto; flex-wrap: nowrap; }
+  .menu-admin .nav-link { white-space: nowrap; }
+}
+
+.pie { border-top: 1px solid var(--ms-borde); background: rgba(18, 16, 42, 0.6); }

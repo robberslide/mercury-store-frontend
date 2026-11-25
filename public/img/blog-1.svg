@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="CÓMO CANJEAR TU CÓDIGO">
+  <defs>
+    <radialGradient id="haloblog1" cx="80%" cy="10%" r="80%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0a0818" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#0a0818"/>
+  <rect width="800" height="500" fill="url(#haloblog1)"/>
+  <text x="60" y="200" fill="#ece9f8" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="52" font-weight="700"><tspan x="60" dy="0">CÓMO CANJEAR</tspan><tspan x="60" dy="56">TU CÓDIGO</tspan></text>
+  <text x="60" y="400" fill="#22d3ee" font-family="Inter, Segoe UI, sans-serif" font-size="22">Blog Mercury Store</text>
+  <g transform="translate(660,380) scale(1.1)"><ellipse cx="0" cy="0" rx="52" ry="16" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)" opacity="0.9"/><circle cx="0" cy="0" r="28" fill="#22d3ee"/><circle cx="-9" cy="-8" r="6" fill="#0a0818" opacity="0.35"/><circle cx="8" cy="7" r="4" fill="#0a0818" opacity="0.25"/><path d="M-52 8 A52 16 0 0 0 52 -8" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)"/></g>
+</svg>

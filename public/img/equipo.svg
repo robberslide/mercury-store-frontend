@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Atención de Mercury Store">
+  <rect width="900" height="520" fill="#0a0818"/>
+  <rect x="60" y="70" width="360" height="380" rx="20" fill="#171238" stroke="#22d3ee" stroke-width="3"/>
+  <rect x="96" y="120" width="288" height="26" rx="13" fill="#2a2358"/>
+  <rect x="96" y="170" width="220" height="26" rx="13" fill="#2a2358"/>
+  <rect x="96" y="240" width="288" height="90" rx="14" fill="#7c3aed" opacity="0.35"/>
+  <text x="120" y="296" fill="#ece9f8" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="28" font-weight="700">+2.300 ventas</text>
+  <rect x="96" y="360" width="180" height="44" rx="22" fill="#22d3ee"/>
+  <text x="186" y="389" text-anchor="middle" fill="#0a0818" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="600">Responder</text>
+  <g transform="translate(660,250) scale(1.6)"><ellipse cx="0" cy="0" rx="52" ry="16" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)" opacity="0.9"/><circle cx="0" cy="0" r="28" fill="#22d3ee"/><circle cx="-9" cy="-8" r="6" fill="#0a0818" opacity="0.35"/><circle cx="8" cy="7" r="4" fill="#0a0818" opacity="0.25"/><path d="M-52 8 A52 16 0 0 0 52 -8" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)"/></g>
+
+  <text x="500" y="430" fill="#a49fce" font-family="Inter, Segoe UI, sans-serif" font-size="22">Atención de 10:00 a 00:00, todos los días</text>
+</svg>

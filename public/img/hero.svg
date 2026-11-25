@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Mercury Store, recargas y códigos digitales">
+  <defs>
+    <radialGradient id="halohero" cx="30%" cy="10%" r="90%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0a0818" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="mallahero" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0 L0 0 0 36" fill="none" stroke="#2a2358" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="620" fill="#0a0818"/>
+  <rect width="900" height="620" fill="url(#mallahero)" opacity="0.6"/>
+  <rect width="900" height="620" fill="url(#halohero)"/>
+  <g transform="translate(300,250) scale(1.9)"><ellipse cx="0" cy="0" rx="52" ry="16" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)" opacity="0.9"/><circle cx="0" cy="0" r="28" fill="#22d3ee"/><circle cx="-9" cy="-8" r="6" fill="#0a0818" opacity="0.35"/><circle cx="8" cy="7" r="4" fill="#0a0818" opacity="0.25"/><path d="M-52 8 A52 16 0 0 0 52 -8" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)"/></g>
+
+  <g transform="translate(560,180)">
+    <rect x="-90" y="-60" width="230" height="136" rx="14" fill="#7c3aed" stroke="#22d3ee" stroke-width="5" opacity="0.95"/>
+    <rect x="-90" y="-22" width="230" height="24" fill="#0a0818" opacity="0.5"/>
+    <text x="-70" y="-32" fill="#ece9f8" font-family="Inter, Segoe UI, sans-serif" font-size="17" letter-spacing="2">GIFT CARD</text>
+  </g>
+  <g transform="translate(620,400)">
+    <circle cx="0" cy="0" r="52" fill="#ffd166" stroke="#b8862b" stroke-width="5"/>
+    <path d="M-14 20 L0 -22 L14 20 L0 7 Z" fill="#8a6320"/>
+  </g>
+  <text x="60" y="530" fill="#ece9f8" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="44" font-weight="700" letter-spacing="4">MERCURY STORE</text>
+  <text x="60" y="568" fill="#22d3ee" font-family="Inter, Segoe UI, sans-serif" font-size="22">Tu tienda de confianza</text>
+</svg>

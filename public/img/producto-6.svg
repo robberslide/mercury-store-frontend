@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Gift card Steam 10 USD">
+  <defs>
+    <radialGradient id="halo6a" cx="22%" cy="12%" r="88%">
+      <stop offset="0%" stop-color="#1b6ec2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0a0818" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card6a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171238"/>
+      <stop offset="100%" stop-color="#0f0c26"/>
+    </linearGradient>
+    <pattern id="malla6a" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0 L0 0 0 34" fill="none" stroke="#2a2358" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#0a0818"/>
+  <rect width="800" height="600" fill="url(#malla6a)" opacity="0.5"/>
+  <rect width="800" height="600" fill="url(#halo6a)"/>
+  <rect x="110" y="120" width="580" height="360" rx="26" fill="url(#card6a)"
+        stroke="#22d3ee" stroke-width="3"/>
+  <rect x="110" y="120" width="580" height="360" rx="26" fill="none"
+        stroke="#1b6ec2" stroke-width="10" opacity="0.18"/>
+  <g transform="translate(400,238)">
+    <rect x="-118" y="-62" width="236" height="140" rx="14" fill="#7c3aed" stroke="#22d3ee" stroke-width="5"/>
+    <rect x="-118" y="-22" width="236" height="26" fill="#0a0818" opacity="0.55"/>
+    <rect x="46" y="26" width="58" height="34" rx="6" fill="#0a0818" opacity="0.5"/>
+    <text x="-96" y="-32" fill="#ece9f8" font-family="Inter, Segoe UI, sans-serif" font-size="18" letter-spacing="2">GIFT CARD</text>
+    <text x="-96" y="60" fill="#22d3ee" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="40" font-weight="700">10 USD</text>
+  </g>
+  <text x="400" y="352" text-anchor="middle" fill="#ece9f8" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="46" font-weight="700"><tspan x="400" dy="0">GIFT CARD</tspan><tspan x="400" dy="52">10 USD</tspan></text>
+  <text x="400" y="424" text-anchor="middle" fill="#a49fce" font-family="Inter, Segoe UI, sans-serif" font-size="22">Saldo para tu billetera de Steam</text>
+  <g transform="translate(640,172) scale(0.42)"><ellipse cx="0" cy="0" rx="52" ry="16" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)" opacity="0.9"/><circle cx="0" cy="0" r="28" fill="#22d3ee"/><circle cx="-9" cy="-8" r="6" fill="#0a0818" opacity="0.35"/><circle cx="8" cy="7" r="4" fill="#0a0818" opacity="0.25"/><path d="M-52 8 A52 16 0 0 0 52 -8" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)"/></g>
+  <text x="150" y="180" fill="#22d3ee" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="20" font-weight="600" letter-spacing="3">MERCURY STORE</text>
+</svg>

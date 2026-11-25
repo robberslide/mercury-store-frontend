@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Camiseta oficial Mercury Store">
+  <defs>
+    <radialGradient id="halo9a" cx="22%" cy="12%" r="88%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0a0818" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card9a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171238"/>
+      <stop offset="100%" stop-color="#0f0c26"/>
+    </linearGradient>
+    <pattern id="malla9a" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0 L0 0 0 34" fill="none" stroke="#2a2358" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#0a0818"/>
+  <rect width="800" height="600" fill="url(#malla9a)" opacity="0.5"/>
+  <rect width="800" height="600" fill="url(#halo9a)"/>
+  <rect x="110" y="120" width="580" height="360" rx="26" fill="url(#card9a)"
+        stroke="#22d3ee" stroke-width="3"/>
+  <rect x="110" y="120" width="580" height="360" rx="26" fill="none"
+        stroke="#7c3aed" stroke-width="10" opacity="0.18"/>
+  <g transform="translate(400,258) scale(0.62)">
+    <path d="M-100 -118 C-60 -78 60 -78 100 -118 L162 -96 L214 30 L136 62 L122 34 L122 168
+             Q0 190 -122 168 L-122 34 L-136 62 L-214 30 L-162 -96 Z"
+          fill="#141033" stroke="#22d3ee" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M-100 -118 C-60 -78 60 -78 100 -118 L92 -136 C52 -108 -52 -108 -92 -136 Z" fill="#22d3ee"/>
+    <path d="M-104 20 L-40 168 M104 20 L40 168" stroke="#22d3ee" stroke-width="6" opacity="0.5"/>
+    <path d="M-70 60 L-10 60 M-70 92 L30 92" stroke="#7c3aed" stroke-width="10" opacity="0.8"/>
+  </g>
+  <text x="400" y="352" text-anchor="middle" fill="#ece9f8" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="46" font-weight="700"><tspan x="400" dy="0">CAMISETA</tspan><tspan x="400" dy="52">OFICIAL</tspan></text>
+  <text x="400" y="424" text-anchor="middle" fill="#a49fce" font-family="Inter, Segoe UI, sans-serif" font-size="22">Sublimado completo, tallas S a XXL</text>
+  <g transform="translate(640,172) scale(0.42)"><ellipse cx="0" cy="0" rx="52" ry="16" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)" opacity="0.9"/><circle cx="0" cy="0" r="28" fill="#22d3ee"/><circle cx="-9" cy="-8" r="6" fill="#0a0818" opacity="0.35"/><circle cx="8" cy="7" r="4" fill="#0a0818" opacity="0.25"/><path d="M-52 8 A52 16 0 0 0 52 -8" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)"/></g>
+  <text x="150" y="180" fill="#22d3ee" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="20" font-weight="600" letter-spacing="3">MERCURY STORE</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="110 diamantes Free Fire">
+  <defs>
+    <radialGradient id="halo4a" cx="22%" cy="12%" r="88%">
+      <stop offset="0%" stop-color="#0e7490" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0a0818" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card4a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171238"/>
+      <stop offset="100%" stop-color="#0f0c26"/>
+    </linearGradient>
+    <pattern id="malla4a" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0 L0 0 0 34" fill="none" stroke="#2a2358" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#0a0818"/>
+  <rect width="800" height="600" fill="url(#malla4a)" opacity="0.5"/>
+  <rect width="800" height="600" fill="url(#halo4a)"/>
+  <rect x="110" y="120" width="580" height="360" rx="26" fill="url(#card4a)"
+        stroke="#22d3ee" stroke-width="3"/>
+  <rect x="110" y="120" width="580" height="360" rx="26" fill="none"
+        stroke="#0e7490" stroke-width="10" opacity="0.18"/>
+  <g transform="translate(400,246)">
+    <path d="M0 -56 L52 -14 L0 62 L-52 -14 Z" fill="#22d3ee" stroke="#0ea5b7" stroke-width="5"/>
+    <path d="M0 -56 L0 62 M-52 -14 L52 -14" stroke="#0b7285" stroke-width="4" opacity="0.7"/>
+    <path d="M0 -56 L-24 -14 L0 62 L24 -14 Z" fill="#7de9f8" opacity="0.55"/>
+  </g>
+  <text x="400" y="352" text-anchor="middle" fill="#ece9f8" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="46" font-weight="700"><tspan x="400" dy="0">110</tspan><tspan x="400" dy="52">DIAMANTES</tspan></text>
+  <text x="400" y="424" text-anchor="middle" fill="#a49fce" font-family="Inter, Segoe UI, sans-serif" font-size="22">Recarga directa con tu ID de jugador</text>
+  <g transform="translate(640,172) scale(0.42)"><ellipse cx="0" cy="0" rx="52" ry="16" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)" opacity="0.9"/><circle cx="0" cy="0" r="28" fill="#22d3ee"/><circle cx="-9" cy="-8" r="6" fill="#0a0818" opacity="0.35"/><circle cx="8" cy="7" r="4" fill="#0a0818" opacity="0.25"/><path d="M-52 8 A52 16 0 0 0 52 -8" fill="none" stroke="#22d3ee" stroke-width="5" transform="rotate(-22)"/></g>
+  <text x="150" y="180" fill="#22d3ee" font-family="Chakra Petch, Segoe UI, sans-serif" font-size="20" font-weight="600" letter-spacing="3">MERCURY STORE</text>
+</svg>
