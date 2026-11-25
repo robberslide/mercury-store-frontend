@@ -77,6 +77,13 @@ describe('App (integración con la API simulada)', () => {
     expect(tokens.leer()).toBeNull();
   });
 
+  it('si el token expira estando en una página protegida, lleva al login con el aviso', async () => {
+    spyOn(window, 'fetch').and.callFake(backendFalso({ usuarioDelToken: null }));
+    guardarSesion(SESION_CLIENTE);
+    abrir('/mis-pedidos');
+    expect(await screen.findByText('Tu sesión expiró. Vuelve a ingresar.')).toBeTruthy();
+  });
+
   it('un vendedor que escribe la URL de usuarios vuelve al tablero con aviso', async () => {
     spyOn(window, 'fetch').and.callFake(backendFalso({ usuarioDelToken: SESION_VENDEDOR }));
     guardarSesion(SESION_VENDEDOR);

@@ -83,12 +83,13 @@ export function Rutas() {
 function VigilarSesion() {
   const { expirada, olvidarExpiracion } = useSesion();
   const navegar = useNavigate();
-  const { pathname } = useLocation();
+  const { pathname, state } = useLocation();
   useEffect(() => {
     if (!expirada) return;
     olvidarExpiracion();
-    if (pathname !== '/login') navegar('/login', { state: { desde: pathname, motivo: 'expirada' } });
-  }, [expirada, olvidarExpiracion, navegar, pathname]);
+    const desde = pathname === '/login' ? state?.desde : pathname;
+    navegar('/login', { replace: pathname === '/login', state: { desde, motivo: 'expirada' } });
+  }, [expirada, olvidarExpiracion, navegar, pathname, state]);
   return null;
 }
 

@@ -54,7 +54,7 @@ export default function Encabezado() {
             {esPersonal && (
               <Nav.Link as={NavLink} to="/admin" onClick={() => setAbierto(false)}>Panel</Nav.Link>
             )}
-            {sesion && (
+            {sesion && !esPersonal && (
               <Nav.Link as={NavLink} to="/mis-pedidos" onClick={() => setAbierto(false)}>Mis pedidos</Nav.Link>
             )}
           </Nav>

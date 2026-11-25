@@ -99,3 +99,7 @@ h1, h2, h3, .marca, .display-5, .display-4 {
 }
 
 .pie { border-top: 1px solid var(--ms-borde); background: rgba(18, 16, 42, 0.6); }
+
+/* EP3: la barra no parte textos en dos líneas */
+.barra-principal .nav-link,
+.barra-principal .navbar-text { white-space: nowrap; }
