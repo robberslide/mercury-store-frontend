@@ -17,7 +17,7 @@ La tienda de la entrega 2 (React + Bootstrap) ahora consume una **API REST en Sp
 ```bash
 npm install
 npm run dev          # http://localhost:5173
-npm test             # 208 pruebas con Jasmine + Karma y cobertura
+npm test             # 209 pruebas con Jasmine + Karma y cobertura
 npm run build        # versión de producción en dist/
 ```
 
@@ -80,7 +80,7 @@ src/hooks/useCargar.js  Carga datos asíncronos con { datos, cargando, error, re
 
 ## Pruebas
 
-`npm test` corre **208 pruebas** en Chrome sin ventana y exige una cobertura mínima (hoy ~95 % de líneas).
+`npm test` corre **209 pruebas** en Chrome sin ventana y exige una cobertura mínima (hoy ~95 % de líneas).
 
 | Archivo | Qué prueba |
 |---|---|
@@ -91,4 +91,4 @@ src/hooks/useCargar.js  Carga datos asíncronos con { datos, cargando, error, re
 | `pages/admin/admin.spec.jsx` | Permisos por rol y CRUD del panel con errores del backend |
 | `utils/*.spec.js`, `components/*.spec.jsx` | Lógica pura y componentes (validaciones, carro, formato, props y estado) |
 
-Las pruebas de integración del backend (JUnit + MockMvc) están en el repo del backend.
+Las 38 pruebas del backend (base de datos e integración con JUnit + MockMvc) están en el repo del backend.
